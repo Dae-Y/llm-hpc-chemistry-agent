@@ -6,6 +6,26 @@
 
 LLM-HPC bridges the gap between natural language requests and high-performance computing (HPC) workflows. It allows chemists to describe their intent (e.g., "Optimize aspirin and calculate its IR spectrum") and automatically generates, executes, and analyzes the necessary ORCA calculations.
 
+## 🎥 Project Demo
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=mZ7BP0zImfQ">
+    <img
+      src="assets/poster/Daehwan_Poster.png"
+      alt="LLM-HPC project poster — click to watch the full demo"
+      width="850"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <strong>Click the poster above to watch the full project demonstration on YouTube.</strong>
+</p>
+
+* 🎬 [Watch the full project demo](https://www.youtube.com/watch?v=mZ7BP0zImfQ)
+* 🖼️ [View the full research poster](assets/poster/Daehwan_Poster.png)
+
+
 ## What It Does
 
 1.  **Understands Request**: Translates natural language into a structured computational graph (DAG).
